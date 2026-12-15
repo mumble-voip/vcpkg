@@ -11,90 +11,90 @@ endif()
 
 set(ARCHIVE NOTFOUND)
 set(DEBUG_INFO_ARCHIVE NOTFOUND)
-# For convenient updates, use
-# vcpkg install shader-slang --cmake-args=-DVCPKG_SHADER_SLANG_UPDATE=1
-if(key STREQUAL "windows-x64" OR VCPKG_SHADER_SLANG_UPDATE)
+# For convenient updates, update the version in vcpkg.json
+# and then run update_shas.py
+if(key STREQUAL "windows-x64")
 	vcpkg_download_distfile(
 		ARCHIVE
 		URLS "https://github.com/shader-slang/slang/releases/download/v${VERSION}/slang-${VERSION}-windows-x86_64.zip"
 		FILENAME "slang-${VERSION}-windows-x86_64.zip"
-		SHA512 2858d9dec2ab2983619dc6a41a72a8a5625554cd5db1837c10c20d6f5fecc4679633b0184a6990235113e644533578de23fba541239bdf6a9bef18f45fa8f53b
+		SHA512 c3f5d69f6f1c847673e660351731ba9bb6bdab2b8a5b5f05159459c133174d6f132c86edc7f05d8a272789611080b43b0c2abd92e4e52316b543085f3972e851
 	)
 	vcpkg_download_distfile(
 		DEBUG_INFO_ARCHIVE
 		URLS "https://github.com/shader-slang/slang/releases/download/v${VERSION}/slang-${VERSION}-windows-x86_64-debug-info.zip"
 		FILENAME "slang-${VERSION}-windows-x86_64-debug-info.zip"
-		SHA512 7aa6e02d772f8b5b9ece4a757ce2e78f8c5af002e3408acf8251926a503f77c57e5e237c57c92e26c33f1b7eeea16e776e456ad6a1f1c555a2c178968e470633
+		SHA512 9a381a31ab9fb884c1d9ec794757fd143a0a70d31e9da50352458a03e2a9dbbb4703624aadb1846127810a4ce3952419912be2c4367139b9e6f148255ed8e03f
 	)
 endif()
-if(key STREQUAL "windows-arm64" OR VCPKG_SHADER_SLANG_UPDATE)
+if(key STREQUAL "windows-arm64")
 	vcpkg_download_distfile(
 		ARCHIVE
 		URLS "https://github.com/shader-slang/slang/releases/download/v${VERSION}/slang-${VERSION}-windows-aarch64.zip"
 		FILENAME "slang-${VERSION}-windows-aarch64.zip"
-		SHA512 2db52fc012b0e111094732f797bc98c436084cf824e673f5f17ab1c9e8ffcc99d71b99e772b85734955b1a50c007565cad3195efcf5c2a5fb2b18559d5a912ff
+		SHA512 aa48d4543b3249c755f045f83f4b65a589aff2bee5da282a036f6f54816ca5639dfbcbdc60c7bf5093ad2cf31478a37e0bd42130f40689f6f7741982cc3ae05f
 	)
 	vcpkg_download_distfile(
 		DEBUG_INFO_ARCHIVE
 		URLS "https://github.com/shader-slang/slang/releases/download/v${VERSION}/slang-${VERSION}-windows-aarch64-debug-info.zip"
 		FILENAME "slang-${VERSION}-windows-aarch64-debug-info.zip"
-		SHA512 aeab18def174a5cf994afe147500e405e5a3516fcd6760cd6bd6f332ef397d05892c4dc90c5a47bcc1b5e5edfc58fddb5f5f8b97469a18da6d3cdab4d29f3c7e
+		SHA512 a36441770ae27f70d9dcea8297f9f8eab658110cc3b989f43356100e7f922ff327a3b600879768a1be91969f1f4d3f7fcd6dca91e904e2e1fc5d49506277ef57
 	)
 endif()
-if(key STREQUAL "macosx-x64" OR VCPKG_SHADER_SLANG_UPDATE)
+if(key STREQUAL "macosx-x64")
 	vcpkg_download_distfile(
 		ARCHIVE
 		URLS "https://github.com/shader-slang/slang/releases/download/v${VERSION}/slang-${VERSION}-macos-x86_64.zip"
 		FILENAME "slang-${VERSION}-macos-x86_64.zip"
-		SHA512 748798d3edda86ee925952d2737386e4dab7d77cd59bc44ebb45468fb311c82214845ec5e233936b3e139553824b3ca6463f6058da1c22b33c2a18facf94b1b6
+		SHA512 2f2ac46439f415766bd6ac864bac2f25cad8214333bb5de012b5ae6edc0fd76418153f35805fc5a8efcfce64cec7504554e454cd749e471112944a0bfa1df530
 	)
 	vcpkg_download_distfile(
 		DEBUG_INFO_ARCHIVE
 		URLS "https://github.com/shader-slang/slang/releases/download/v${VERSION}/slang-${VERSION}-macos-x86_64-debug-info.zip"
 		FILENAME "slang-${VERSION}-macos-x86_64-debug-info.zip"
-		SHA512 cc879cfb7dc172166e55fb48dca9b7b2ae489b2aaa1f261877e4b0b81bbaceda02c1cd217c5e265b3cf30ade85d623c8a0b7daee99cddcf40496514a2d941b4e
+		SHA512 c015c6dd9f68f67500d627f0f05418e6af19f55fc8dd1e76985d9d5957e2f391d30c84e819073053d63cb274fd9681f4d811315e3718cc6fb45bcda8b5de15b3
 	)
 endif()
-if(key STREQUAL "macosx-arm64" OR VCPKG_SHADER_SLANG_UPDATE)
+if(key STREQUAL "macosx-arm64")
 	vcpkg_download_distfile(
 		ARCHIVE
 		URLS "https://github.com/shader-slang/slang/releases/download/v${VERSION}/slang-${VERSION}-macos-aarch64.zip"
 		FILENAME "slang-${VERSION}-macos-aarch64.zip"
-		SHA512 49b642688aedf2dca302f6478024e27a06d9cbe0dfb9720c0eedfc67031b10c058bb1cf34a1c3842a3e5013e9aa4f7e98f0ab64af70f516188579e3e4417e117
+		SHA512 7283ae5e4f3f25b6148ad008eab9e9fa21e8c2133d80dfad8e181ab8a1c7e934f879e0b351273599dc0814353598206868eb10edb60441e526d48acb52bd3205
 	)
 	vcpkg_download_distfile(
 		DEBUG_INFO_ARCHIVE
 		URLS "https://github.com/shader-slang/slang/releases/download/v${VERSION}/slang-${VERSION}-macos-aarch64-debug-info.zip"
 		FILENAME "slang-${VERSION}-macos-aarch64-debug-info.zip"
-		SHA512 adda18bc8a0c33fc99bf27ca22fe5602d5e354976be8de865b887f7a159e34035988b300b3d37f04b3f568d5c2659f04c07457230ffe55851eed38a5cbcb2b0e
+		SHA512 3f4cd70739341f88abbc71d7b7a1237ee25c95f734ed02b4a2597332084fd41a409360234b9851469233bae8d18a583658537def903b8eea9882cde69cec128b
 	)
 endif()
-if(key STREQUAL "linux-x64" OR VCPKG_SHADER_SLANG_UPDATE)
+if(key STREQUAL "linux-x64")
 	vcpkg_download_distfile(
 		ARCHIVE
 		URLS "https://github.com/shader-slang/slang/releases/download/v${VERSION}/slang-${VERSION}-linux-x86_64.zip"
 		FILENAME "slang-${VERSION}-linux-x86_64.zip"
-		SHA512 c88a793525a7fcea2748ec58edf0812ca6d4f593c92f6983146a878c49def3d03e1b9f25f2bf0e29efabb084e956d5c84911ccad87cf30541bac976050c6d907
+		SHA512 cc93385635f792afa1263da32c4c8165248e3546bdf62af48ce17fd195818684a78a85af7bbb8715157de99ffb3f29b7db8c57057328c2374801d68ba2edb37d
 	)
 	vcpkg_download_distfile(
 		DEBUG_INFO_ARCHIVE
 		URLS "https://github.com/shader-slang/slang/releases/download/v${VERSION}/slang-${VERSION}-linux-x86_64-debug-info.zip"
 		FILENAME "slang-${VERSION}-linux-x86_64-debug-info.zip"
-		SHA512 d9b209a247931bc0466e811c82b38e9adffb87784c3b76882e5be7aba642f19b13c364b2355a92efb66c470c5fa513d40b98e330cf427f07a30b47fc2f62bb22
+		SHA512 16367c2ea35505c49dd947f021be371ca74ed165bcb2942da3d54bb9b95b02af62a3ab93bfd8af40ffdbbab294cc664a7979d2326eae4d75a4f61b132cb8aaf2
 	)
 endif()
-if(key STREQUAL "linux-arm64" OR VCPKG_SHADER_SLANG_UPDATE)
+if(key STREQUAL "linux-arm64")
 	vcpkg_download_distfile(
 		ARCHIVE
 		URLS "https://github.com/shader-slang/slang/releases/download/v${VERSION}/slang-${VERSION}-linux-aarch64.zip"
 		FILENAME "slang-${VERSION}-linux-aarch64.zip"
-		SHA512 6fb6f1a9e9975578ee95e0220fbc0fb86d9f8a9d47c9a3b4128a8cee9aa85b3de7c2b6d761ab9bc4134be7579f2502b13f822a7b17a2fe5ea9f18a1d128e80ef
+		SHA512 73148456f56d1169e45848dbe53b6adcb79a996ebd0742e74f2a892a29760a07784bb2e9749692d18235e99a4e0212ea88986b4979f529fc54c2c375d4fa4886
 	)
 	vcpkg_download_distfile(
 		DEBUG_INFO_ARCHIVE
 		URLS "https://github.com/shader-slang/slang/releases/download/v${VERSION}/slang-${VERSION}-linux-aarch64-debug-info.zip"
 		FILENAME "slang-${VERSION}-linux-aarch64-debug-info.zip"
-		SHA512 74d940dc5cc3bbb8f7d95f73d51c82826789cabd3212425a0bef81ccc015790d49bbc4fe32518e850f379925cec3e1601c8cb3160ef942ace80d3441dc224587
+		SHA512 02e43d9311bf600833665bf76009b8f8e10555af2b547360cf17afe8bd0a198bdc926fa4cef1fde1f9766a4ce2c33246860043f28cdc29df58e27a5ebec72429
 	)
 endif()
 if(NOT ARCHIVE)
@@ -115,11 +115,6 @@ if(DEBUG_INFO_ARCHIVE)
 	)
 endif()
 
-if(VCPKG_SHADER_SLANG_UPDATE)
-	message(STATUS "All downloads are up-to-date.")
-	message(FATAL_ERROR "Stopping due to VCPKG_SHADER_SLANG_UPDATE being enabled.")
-endif()
-
 file(GLOB libs
 	"${BINDIST_PATH}/lib/*.lib"
 	"${BINDIST_PATH}/lib/*.dylib"
@@ -127,6 +122,10 @@ file(GLOB libs
 	"${BINDIST_PATH}/lib/*.so.0.${VERSION}" # On linux, some of the .so files are postfixed by the version.
 )
 file(INSTALL ${libs} DESTINATION "${CURRENT_PACKAGES_DIR}/lib")
+
+if(NOT VCPKG_TARGET_IS_WINDOWS)
+  file(INSTALL "${BINDIST_PATH}/lib/pkgconfig/slang-compiler.pc" DESTINATION "${CURRENT_PACKAGES_DIR}/lib/pkgconfig")
+endif()
 
 file(GLOB dyn_libs
 	"${BINDIST_PATH}/lib/*.dylib"
@@ -139,12 +138,15 @@ if(VCPKG_TARGET_IS_WINDOWS)
   list(APPEND dyn_libs ${dlls})
   file(INSTALL ${dlls} DESTINATION "${CURRENT_PACKAGES_DIR}/bin")
 
-  # In windows, the debug symbols are on the root directory of the debug archive
   if(DEBUG_INFO_PATH)
-    file(GLOB pdb_files "${DEBUG_INFO_PATH}/*.pdb")
-    if(pdb_files)
-      file(INSTALL ${pdb_files} DESTINATION "${CURRENT_PACKAGES_DIR}/bin")
+    file(GLOB pdb_files "${DEBUG_INFO_PATH}/bin/*.pdb")
+    if(NOT pdb_files)
+      message(FATAL_ERROR "No PDB files found in the upstream debug-info archive.")
     endif()
+    set(runtime_pdbs ${pdb_files})
+    # slang.pdb belongs to slang.exe, not slang.dll.
+    list(FILTER runtime_pdbs EXCLUDE REGEX "/slang(c|d|i)?[.]pdb$")
+    file(INSTALL ${runtime_pdbs} DESTINATION "${CURRENT_PACKAGES_DIR}/bin")
   endif()
 endif()
 
@@ -192,9 +194,16 @@ endif()
 file(INSTALL ${dyn_libs} DESTINATION "${CURRENT_PACKAGES_DIR}/tools/shader-slang")
 file(COPY ${standard_modules} DESTINATION "${CURRENT_PACKAGES_DIR}/tools/shader-slang")
 vcpkg_copy_tools(TOOL_NAMES slangc slangd slangi slang SEARCH_DIR "${BINDIST_PATH}/bin")
+if(VCPKG_TARGET_IS_WINDOWS AND pdb_files)
+  file(INSTALL ${pdb_files} DESTINATION "${CURRENT_PACKAGES_DIR}/tools/shader-slang")
+endif()
 
 file(GLOB headers "${BINDIST_PATH}/include/*.h")
 file(INSTALL ${headers} DESTINATION "${CURRENT_PACKAGES_DIR}/include")
+
+if(NOT VCPKG_TARGET_IS_WINDOWS)
+  vcpkg_fixup_pkgconfig()
+endif()
 
 block(SCOPE_FOR VARIABLES)
 	set(VCPKG_BUILD_TYPE Release) # no debug binaries anyways
@@ -219,9 +228,11 @@ endblock()
 
 file(INSTALL "${CMAKE_CURRENT_LIST_DIR}/usage" DESTINATION "${CURRENT_PACKAGES_DIR}/share/${PORT}")
 
+file(GLOB third_party_notices LIST_DIRECTORIES false "${BINDIST_PATH}/third-party-notices/*")
 vcpkg_install_copyright(
 	FILE_LIST
 		"${BINDIST_PATH}/LICENSE"
+		${third_party_notices}
 		"${BINDIST_PATH}/LICENSES/Apache-2.0.txt"
 		"${BINDIST_PATH}/LICENSES/BSL-1.0.txt"
 		"${BINDIST_PATH}/LICENSES/CC-BY-4.0.txt"

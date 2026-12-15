@@ -4,7 +4,7 @@ vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO fastfloat/fast_float
     REF "v${VERSION}"
-    SHA512 ea56dc378bd9880346fca9a8c686ab1907a78be4e9637facb0da5eb05f4a729216c0145ca760478db94bfa3636ed61d4a699540fc0eab106de352c579ad19aff
+    SHA512 ac0167fa1329a07c474ab21a01acd65ff40d820b933efcd425435a29a78e2d208cf177c94f11a52308aecd299b0a7573073084846def4acecba656f46d403dcc
     HEAD_REF master
 )
 

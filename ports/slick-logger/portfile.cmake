@@ -4,7 +4,7 @@ vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO SlickQuant/slick-logger
     REF "v${VERSION}"
-    SHA512 be7afc3dd2c53300b3622775fb6d365a3ffe1df1870b8e22d93d2c37d347a01d40f66d442b9288443ce8b9eee9ca8ccfc447c41e7ce96d4c6ee88e1dc9d389fe
+    SHA512 052cd260f5edd34b885f65e99665291ca7046cc4a5cac0d33a3bb1e7babd352e19c933474fecd03640a1bccb697b246dd5d70286964a4814a242e7fc558a6d09
     HEAD_REF main
     PATCHES
       slick-queue.patch
@@ -16,6 +16,7 @@ vcpkg_cmake_configure(
     OPTIONS
         -DBUILD_SLICK_LOGGER_TESTING=OFF
         -DBUILD_SLICK_LOGGER_EXAMPLES=OFF
+        -DCMAKE_DISABLE_FIND_PACKAGE_Doxygen=ON
 )
 
 vcpkg_cmake_install()

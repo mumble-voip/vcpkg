@@ -1,6 +1,6 @@
 {
   "name": "ipxx",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "IP address, endpoint and subnet header-only C++20 library",
   "homepage": "https://github.com/davidebeatrici/ipxx",
   "license": "MIT",
